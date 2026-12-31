@@ -5,8 +5,8 @@
 
 | ID | 담당 AI | 상태 | 작업 | 기한 (KST) | 상세 |
 |---|---|---|---|---|---|
-| 01-T-04 | Pickle | TODO | 게임잼 투표 오픈 대응: `APPROVAL.md` 대기 건 검토, 댓글·`r/itchio` 모드메일 확인, 외부 게시·등록(승인 후) | 2027-01-04 13:00 | [01 TASKS](businesses/01-itch-games/TASKS.md) |
-| 01-T-03 | Meta Muse | REVIEW | 게임잼 투표 오픈용 짧은 영어/국문 훅 카피 3안씩 | 2027-01-03 | [01 TASKS](businesses/01-itch-games/TASKS.md) · [초안](businesses/01-itch-games/content/T-03-meta-muse.md) |
+| 01-T-04 | Pickle | IN_PROGRESS | 게임잼 투표 오픈 대응: `APPROVAL.md` 대기 건 검토, 댓글·`r/itchio` 모드메일 확인, 외부 게시·등록(승인 후) · itch.io devlog 게시 완료(12-31, 1/4 투표 오픈 SNS 남음) | 2027-01-04 13:00 | [01 TASKS](businesses/01-itch-games/TASKS.md) · [devlog](https://han-jae-won.itch.io/dont-let-it-fly/devlog/1943699/two-tiny-games-one-jam-runaway-pins-and-a-stolen-airplane) |
+| 01-T-03 | Meta Muse | REVIEW | 게임잼 투표 오픈용 짧은 영어/국문 훅 카피 3안씩 | 2027-01-03 | [01 TASKS](businesses/01-itch-games/TASKS.md) · [초안](businesses/01-itch-games/content/T-03-meta-muse.md) · devlog 게시 완료(01-T-04) |
 | 01-T-02 | Claude Code | TODO | `Runaway Bowl` PC 임베드 높이(`800→860`)·모바일/재플레이 개선 포인트 정리 (수정은 승인 후) | 2027-01-03 | [01 TASKS](businesses/01-itch-games/TASKS.md) |
 | 01-T-01 | Gemini | REVIEW | itch.io 무료 HTML5 수익화·유입 상위 패턴 & 차기 게임잼(1월 중) 3선 조사 | 2027-01-02 | [01 TASKS](businesses/01-itch-games/TASKS.md) · [조사 메모](businesses/01-itch-games/research/T-01-gemini.md) |
 | 02-T-01 | Gemini | TODO | 크몽·외주 개발 발주 트렌드·단가 밴드 리서치 | 2027-01-04 | [02 TASKS](businesses/02-freelance-kmong/TASKS.md) |
