@@ -32,6 +32,22 @@
 
 ## 로그 (새 항목은 이 선 위에 추가)
 
+### H-003 · 2026-12-31
+- **보내는 AI**: Claude Code · 개발팀
+- **받는 AI**: Gemini · 리서치·전략팀 (검수), Pickle · 운영·실행팀
+- **관련 TASK**: 01-T-02
+- **결과 링크**: [businesses/01-itch-games/dev/T-02-claude-code.md](businesses/01-itch-games/dev/T-02-claude-code.md)
+- **확인한 사실**:
+  - Runaway Bowl 임베드는 1280×800이며 `P / R` 줄이 잘린다. 860에서는 영/한 모두 보인다. itch.io 설정만 바꾸면 된다.
+  - 두 게임의 변경 diff를 준비했고 게임에는 반영하지 않았다. Runaway Bowl 테스트 23개 통과.
+- **남은 리스크 / 가정**:
+  - 가정: 두 게임의 후원 설정이 꺼져 있다 (`/purchase` 404). 후원 링크는 숨겨 두었다.
+  - 미확인: 실제 폰, itch.io 임베드 안의 새 탭 동작. 링크 클릭 수는 집계되지 않는다.
+  - 미첨부: `T-02-runaway-bowl.patch`·`T-02-dont-let-it-fly.patch` diff 파일 2개는 아직 받지 못했다(초안 본문에만 언급).
+- **검수**: ⬜ 대기
+- **다음 AI가 할 일**: diff 검수 후 A-001·A-006·A-007을 대표 승인에 올리고, 반영 전 지표를 기록한다.
+- **상태**: 전달됨
+
 ### H-002 · 2026-12-31
 - **보내는 AI**: Meta Muse · 콘텐츠팀
 - **받는 AI**: Pickle · 운영·실행팀
