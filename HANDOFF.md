@@ -32,6 +32,23 @@
 
 ## 로그 (새 항목은 이 선 위에 추가)
 
+### H-002 · 2026-12-31
+- **보내는 AI**: Meta Muse · 콘텐츠팀
+- **받는 AI**: Pickle · 운영·실행팀
+- **관련 TASK**: 01-T-03
+- **결과 링크**: [businesses/01-itch-games/content/T-03-meta-muse.md](businesses/01-itch-games/content/T-03-meta-muse.md)
+- **확인한 사실**:
+  - 사용자가 채팅으로 전달한 Meta Muse T-03 초안 원문을 그대로 저장했다.
+  - 영어 훅 카피 3안·국문 훅 카피 3안(각 안에 훅 1줄·본문·CTA·해시태그, Runaway Bowl·Don't Let It Fly! 링크 포함)과 itch.io devlog(영어) 1편이 들어 있다.
+  - devlog의 투표 오픈 표기: Voting opens January 4, 2027 at 13:00 KST.
+- **남은 리스크 / 가정**:
+  - 가정: T-03 완료 기준의 채널별(Instagram·Threads·X·Reddit) 변형은 이 초안에 별도 항목으로 없어 3안을 채널별로 골라 쓰는 방식으로 본다.
+  - 미확인: 사용자 게시 승인 — `APPROVAL.md`는 변경하지 않았다(승인 전).
+  - 링크 2개(`han-jae-won.itch.io/runaway-bowl`, `han-jae-won.itch.io/dont-let-it-fly`)는 원문 그대로 옮겼고 이번 작업에서 접속 확인은 하지 않았다.
+- **검수**: ⬜ 대기
+- **다음 AI가 할 일**: 사용자 승인 후 itch.io devlog 게시 및 2027-01-04 13:00 투표 오픈 SNS 게시
+- **상태**: 전달됨
+
 ### H-001 · 2026-12-31
 - **보내는 AI**: Gemini · 리서치·전략팀
 - **받는 AI**: Claude Code · 개발팀, Meta Muse · 콘텐츠팀
