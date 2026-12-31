@@ -1,9 +1,9 @@
 # 01-itch-games T-02 · Claude Code 개발팀 변경 초안 (2026-12-31)
 
-> **첨부 안내**: 이 초안이 언급하는 diff 파일 2개(`T-02-runaway-bowl.patch`, `T-02-dont-let-it-fly.patch`)는 **아직 첨부되지 않았습니다.** 아래 내용은 사용자가 채팅으로 전달한 초안 본문 원문을 정리한 것입니다.
+> **첨부 안내**: 이 초안이 언급하는 diff 파일 2개(`T-02-runaway-bowl.patch`, `T-02-dont-let-it-fly.patch`)는 **첨부·저장 완료**되었습니다 — [T-02-runaway-bowl.patch](T-02-runaway-bowl.patch), [T-02-dont-let-it-fly.patch](T-02-dont-let-it-fly.patch). 아래 내용은 사용자가 채팅으로 전달한 초안 본문 원문을 정리한 것입니다.
 
 - 상태: 초안. 게임 저장소, itch.io 페이지, ai-team-hub 어디에도 반영하지 않았다.
-- 첨부 diff(원문 표기): `T-02-runaway-bowl.patch`, `T-02-dont-let-it-fly.patch` (각 저장소 main 기준, `git apply --check` 통과) — **파일 미첨부**
+- 첨부 diff(원문 표기): `T-02-runaway-bowl.patch`, `T-02-dont-let-it-fly.patch` (각 저장소 main 기준, `git apply --check` 통과) — **첨부·저장 완료**
 
 ---
 

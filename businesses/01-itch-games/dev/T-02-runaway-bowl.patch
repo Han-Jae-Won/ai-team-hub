@@ -1,0 +1,92 @@
+From 2784a9dd05dddddefecf2f56f0b4278aaa6168de Mon Sep 17 00:00:00 2001
+From: Claude-Code <noreply@anthropic.com>
+Date: Thu, 31 Dec 2026 18:21:54 +0900
+Subject: [PATCH] T-02: replay and mobile fixes (draft)
+
+---
+ src/input.js | 10 +++++-----
+ src/main.js  |  1 +
+ style.css    | 30 ++++++++++++++++++++++++++++++
+ 3 files changed, 36 insertions(+), 5 deletions(-)
+
+diff --git a/src/input.js b/src/input.js
+index c22ca3f..46d1b95 100644
+--- a/src/input.js
++++ b/src/input.js
+@@ -115,6 +115,11 @@
+         return;
+       }
+ 
++      if (e.code === "KeyR" && state.phase !== "TITLE") {
++        if (!e.repeat && callbacks.onRestart) callbacks.onRestart();
++        return;
++      }
++
+       if (state.paused) return;
+ 
+       // Hot-swap bowling balls anytime during Aiming, Charging, or Rolling!
+@@ -136,11 +141,6 @@
+       if (e.code === "ArrowLeft" || e.code === "KeyA") state.keys.left = true;
+       if (e.code === "ArrowRight" || e.code === "KeyD") state.keys.right = true;
+ 
+-      if (e.code === "KeyR" && state.phase !== "TITLE") {
+-        if (callbacks.onRestart) callbacks.onRestart();
+-        return;
+-      }
+-
+       if ((e.code === "Space" || e.code === "Enter") && (state.phase === "TITLE" || state.phase === "GAMEOVER")) {
+         if (callbacks.onStart) callbacks.onStart();
+         return;
+diff --git a/src/main.js b/src/main.js
+index 6efba8e..01516ee 100644
+--- a/src/main.js
++++ b/src/main.js
+@@ -271,6 +271,7 @@
+     if (state.ballType === ballTypeId && state.ball && state.ball.ballType === ballTypeId) return;
+ 
+     state.ballType = ballTypeId;
++    saved.ballType = ballTypeId; // keep the last pick on restart
+     Storage.saveBallType(ballTypeId);
+     const bt = Rules.getBallType(ballTypeId);
+ 
+diff --git a/style.css b/style.css
+index 20f192d..976c7c0 100644
+--- a/style.css
++++ b/style.css
+@@ -1855,3 +1855,33 @@ kbd {
+ .hud-bottom[hidden] {
+   display: none;
+ }
++
++/* Touch: bigger targets, and result buttons that stay in view on short screens */
++@media (max-width: 960px) and (pointer: coarse) {
++  .ball-dock-btn {
++    min-height: 40px;
++  }
++  #restartBtn {
++    margin-left: 8px;
++  }
++}
++
++@media (max-height: 640px) {
++  .result-actions {
++    position: sticky;
++    bottom: -15px;
++    padding: 8px 0 15px;
++    background: #171c34;
++  }
++}
++
++@media (max-height: 480px) {
++  .result-actions {
++    display: grid;
++    grid-template-columns: repeat(3, 1fr);
++  }
++  .result-actions button {
++    padding: 10px 6px;
++    font-size: 13px;
++  }
++}
+-- 
+2.43.0
+

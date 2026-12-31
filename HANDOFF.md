@@ -43,7 +43,7 @@
 - **남은 리스크 / 가정**:
   - 가정: 두 게임의 후원 설정이 꺼져 있다 (`/purchase` 404). 후원 링크는 숨겨 두었다.
   - 미확인: 실제 폰, itch.io 임베드 안의 새 탭 동작. 링크 클릭 수는 집계되지 않는다.
-  - 미첨부: `T-02-runaway-bowl.patch`·`T-02-dont-let-it-fly.patch` diff 파일 2개는 아직 받지 못했다(초안 본문에만 언급).
+  - 첨부·저장 완료: `T-02-runaway-bowl.patch`·`T-02-dont-let-it-fly.patch` diff 파일 2개를 `businesses/01-itch-games/dev/`에 저장했다(게임 저장소에는 미반영).
 - **검수**: ⬜ 대기
 - **다음 AI가 할 일**: diff 검수 후 A-001·A-006·A-007을 대표 승인에 올리고, 반영 전 지표를 기록한다.
 - **상태**: 전달됨

@@ -12,7 +12,7 @@
 | T-04 | Pickle | IN_PROGRESS | `APPROVAL.md` 대기 건 검토, 투표 오픈 알림/커뮤니티 반응(댓글·`r/itchio` 모드메일 회신) 확인 및 외부 게시·등록 실행 | `APPROVAL.md` · T-03 카피 · `PLAN.md` | 반응 요약 · 승인 요청 `WAIT` 항목 · 게시 링크(승인 후) · [itch.io devlog 게시 완료(2026-12-31)](https://han-jae-won.itch.io/dont-let-it-fly/devlog/1943699/two-tiny-games-one-jam-runaway-pins-and-a-stolen-airplane) | ① `APPROVAL.md` 대기 건 상태 정리 ② 댓글·`r/itchio` 모드메일 회신 확인·기록 ③ 투표 오픈(01-04 13:00) 알림 준비 ④ 외부 게시·등록은 **승인 후에만** 실행 | 2027-01-04 13:00 |
 
 ## 진행 메모
-- **2026-12-31 · 01-T-02**: Claude Code 변경 초안 저장 — 임베드 높이 1280×860 권장(A-001), Runaway Bowl 재시작·모바일 수정 4건(A-007), Don't Let It Fly! 엔딩 CTA·교차 링크·팔로우(A-006). `APPROVAL.md`에 A-006·A-007을 `WAIT`로 올리고 A-001을 정리했다. diff 파일 2개(`.patch`)는 아직 미첨부.
+- **2026-12-31 · 01-T-02**: Claude Code 변경 초안 저장 — 임베드 높이 1280×860 권장(A-001), Runaway Bowl 재시작·모바일 수정 4건(A-007), Don't Let It Fly! 엔딩 CTA·교차 링크·팔로우(A-006). `APPROVAL.md`에 A-006·A-007을 `WAIT`로 올리고 A-001을 정리했다. diff 파일 2개(`T-02-runaway-bowl.patch`, `T-02-dont-let-it-fly.patch`)는 `dev/`에 첨부·저장 완료.
 - **2026-12-31 · 01-T-04**: 사용자 승인(`"Meta Muse가 만든 itch.io devlog 지금 올려 줘"`)으로 T-03 devlog 초안을 Don't Let It Fly! devlog에 **Published**로 게시 완료 — [Two tiny games, one jam: runaway pins and a stolen airplane](https://han-jae-won.itch.io/dont-let-it-fly/devlog/1943699/two-tiny-games-one-jam-runaway-pins-and-a-stolen-airplane) (Post type `General Update or Announcement`, 태그 `AIGameJam`). 스크린샷 `downloads/itch-devlog-t04-posted.png`. `IN_PROGRESS` 유지 — 2027-01-04 13:00 투표 오픈 SNS 게시(승인 후)가 남음.
 
 ## 상태 규칙
