@@ -1,0 +1,21 @@
+# TASKS.md — 이번 주 공통 우선순위 보드
+
+> 3개 트랙에서 **당장 볼 항목만** 모은 요약 보드입니다. 상세(입력·산출물·완료 기준)는 각 트랙 `TASKS.md`에서 관리합니다.
+> 상태: `TODO` → `IN_PROGRESS` → `REVIEW` → `WAIT_APPROVAL` → `DONE` · 승인 큐: `APPROVAL.md`
+
+| ID | 담당 AI | 상태 | 작업 | 기한 (KST) | 상세 |
+|---|---|---|---|---|---|
+| 01-T-04 | Pickle | TODO | 게임잼 투표 오픈 대응: `APPROVAL.md` 대기 건 검토, 댓글·`r/itchio` 모드메일 확인, 외부 게시·등록(승인 후) | 2027-01-04 13:00 | [01 TASKS](businesses/01-itch-games/TASKS.md) |
+| 01-T-03 | Meta Muse | TODO | 게임잼 투표 오픈용 짧은 영어/국문 훅 카피 3안씩 | 2027-01-03 | [01 TASKS](businesses/01-itch-games/TASKS.md) |
+| 01-T-02 | Claude Code | TODO | `Runaway Bowl` PC 임베드 높이(`800→860`)·모바일/재플레이 개선 포인트 정리 (수정은 승인 후) | 2027-01-03 | [01 TASKS](businesses/01-itch-games/TASKS.md) |
+| 01-T-01 | Gemini | TODO | itch.io 무료 HTML5 수익화·유입 상위 패턴 & 차기 게임잼(1월 중) 3선 조사 | 2027-01-02 | [01 TASKS](businesses/01-itch-games/TASKS.md) |
+| 02-T-01 | Gemini | TODO | 크몽·외주 개발 발주 트렌드·단가 밴드 리서치 | 2027-01-04 | [02 TASKS](businesses/02-freelance-kmong/TASKS.md) |
+| 02-T-03 | Meta Muse | TODO | 크몽 서비스 소개 카피·썸네일 기획 | 2027-01-05 | [02 TASKS](businesses/02-freelance-kmong/TASKS.md) |
+| 03-T-01 | Gemini | TODO | Gumroad·래트피드 유사 상품(전자책·AI 스킬팩) 가격·리뷰 분석 | 2027-01-05 | [03 TASKS](businesses/03-ebook-skillpack/TASKS.md) |
+| 03-T-02 | Claude Code | TODO | 「클로드 코드 스킬팩」 패키징·검증 | 2027-01-06 | [03 TASKS](businesses/03-ebook-skillpack/TASKS.md) |
+
+## 규칙
+- 담당 AI는 자기 행의 상태 칸만 바꾼다. 완료·승인 대기는 해당 트랙 `TASKS.md`에도 같이 반영한다.
+- `WAIT_APPROVAL`은 루트 `APPROVAL.md`에 같은 트랙·TASK ID를 적은 `WAIT` 항목이 있어야 한다.
+- 기한이 지난 `TODO` / `IN_PROGRESS`는 피클이 Slack `#비서-피클`로 알린다.
+- 1순위 트랙(01)의 마감(2027-01-04 13:00)이 지나면 이 보드를 02 → 03 순으로 다시 채운다.
