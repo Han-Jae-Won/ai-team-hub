@@ -10,7 +10,7 @@
 | 01-T-02 | Claude Code | DONE | `Runaway Bowl` PC 임베드 높이(`800→860`)·모바일/재플레이 개선 포인트 정리 (수정은 승인 후) | 2027-01-03 | [01 TASKS](businesses/01-itch-games/TASKS.md) · [초안](businesses/01-itch-games/dev/T-02-claude-code.md) · [H-003](HANDOFF.md#h-003--2026-12-31) · A-001·A-006·A-007 DONE · [PR #2 Runaway Bowl](https://github.com/Han-Jae-Won/runaway-bowl/pull/2) 머지 `3bbcf04` · [PR #1 Don't Let It Fly!](https://github.com/Han-Jae-Won/dont-let-it-fly/pull/1) 머지 `af9b908` · itch.io 재업로드 완료(기준: Runaway Views 32/Plays 6, DLIF Views 22/Plays 4, Followers 0) |
 | 01-T-01 | Gemini | REVIEW | itch.io 무료 HTML5 수익화·유입 상위 패턴 & 차기 게임잼(1월 중) 3선 조사 | 2027-01-02 | [01 TASKS](businesses/01-itch-games/TASKS.md) · [조사 메모](businesses/01-itch-games/research/T-01-gemini.md) |
 | 02-T-01 | Gemini | REVIEW | 크몽·외주 개발 발주 트렌드·단가 밴드 리서치 | 2027-01-04 | [02 TASKS](businesses/02-freelance-kmong/TASKS.md) · [조사 메모](businesses/02-freelance-kmong/research/T-01-gemini.md) · [H-004](HANDOFF.md#h-004--2026-12-31) |
-| 02-T-03 | Meta Muse | TODO | 크몽 서비스 소개 카피·썸네일 기획 | 2027-01-05 | [02 TASKS](businesses/02-freelance-kmong/TASKS.md) |
+| 02-T-03 | Meta Muse | REVIEW | 크몽 서비스 소개 카피·썸네일 기획 | 2027-01-05 | [02 TASKS](businesses/02-freelance-kmong/TASKS.md) · [카피·썸네일](businesses/02-freelance-kmong/content/T-03-meta-muse.md) · [H-005](HANDOFF.md#h-005--2026-12-31) |
 | 03-T-01 | Gemini | TODO | Gumroad·래트피드 유사 상품(전자책·AI 스킬팩) 가격·리뷰 분석 | 2027-01-05 | [03 TASKS](businesses/03-ebook-skillpack/TASKS.md) |
 | 03-T-02 | Claude Code | TODO | 「클로드 코드 스킬팩」 패키징·검증 | 2027-01-06 | [03 TASKS](businesses/03-ebook-skillpack/TASKS.md) |
 
