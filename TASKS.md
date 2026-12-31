@@ -13,7 +13,7 @@
 | 02-T-02 | Claude Code | REVIEW | 제안서/포트폴리오 템플릿 · 제안 자동 점검 스크립트 | 2027-01-05 | [02 TASKS](businesses/02-freelance-kmong/TASKS.md) · [정리·테스트 결과](businesses/02-freelance-kmong/dev/T-02-claude-code.md) · [템플릿](businesses/02-freelance-kmong/dev/proposal-template.md) · [예시](businesses/02-freelance-kmong/dev/proposal-example.md) · [점검 스크립트](businesses/02-freelance-kmong/dev/check_proposal.py) · [H-006](HANDOFF.md#h-006--2026-12-31) |
 | 02-T-03 | Meta Muse | REVIEW | 크몽 서비스 소개 카피·썸네일 기획 | 2027-01-05 | [02 TASKS](businesses/02-freelance-kmong/TASKS.md) · [카피·썸네일](businesses/02-freelance-kmong/content/T-03-meta-muse.md) · [H-005](HANDOFF.md#h-005--2026-12-31) |
 | 03-T-01 | Gemini | REVIEW | Gumroad·래트피드 유사 상품(전자책·AI 스킬팩) 가격·리뷰 분석 | 2027-01-05 | [03 TASKS](businesses/03-ebook-skillpack/TASKS.md) · [조사 메모](businesses/03-ebook-skillpack/research/T-01-gemini.md) · [H-007](HANDOFF.md#h-007--2026-12-31) |
-| 03-T-02 | Claude Code | TODO | 「클로드 코드 스킬팩」 패키징·검증 | 2027-01-06 | [03 TASKS](businesses/03-ebook-skillpack/TASKS.md) |
+| 03-T-02 | Claude Code | REVIEW | 「클로드 코드 스킬팩」 패키징·검증 | 2027-01-06 | [03 TASKS](businesses/03-ebook-skillpack/TASKS.md) · [구성·검증 결과](businesses/03-ebook-skillpack/dev/T-02-claude-code.md) · [H-009](HANDOFF.md#h-009--2026-12-31) |
 | 03-T-03 | Meta Muse | REVIEW | 판매 페이지 훅 카피·홍보 스레드/릴스 초안 | 2027-01-07 | [03 TASKS](businesses/03-ebook-skillpack/TASKS.md) · [카피·스레드·릴스](businesses/03-ebook-skillpack/content/T-03-meta-muse.md) · [H-008](HANDOFF.md#h-008--2026-12-31) |
 
 ## 규칙
