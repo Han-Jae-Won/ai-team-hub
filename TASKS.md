@@ -8,7 +8,7 @@
 | 01-T-04 | Pickle | TODO | 게임잼 투표 오픈 대응: `APPROVAL.md` 대기 건 검토, 댓글·`r/itchio` 모드메일 확인, 외부 게시·등록(승인 후) | 2027-01-04 13:00 | [01 TASKS](businesses/01-itch-games/TASKS.md) |
 | 01-T-03 | Meta Muse | TODO | 게임잼 투표 오픈용 짧은 영어/국문 훅 카피 3안씩 | 2027-01-03 | [01 TASKS](businesses/01-itch-games/TASKS.md) |
 | 01-T-02 | Claude Code | TODO | `Runaway Bowl` PC 임베드 높이(`800→860`)·모바일/재플레이 개선 포인트 정리 (수정은 승인 후) | 2027-01-03 | [01 TASKS](businesses/01-itch-games/TASKS.md) |
-| 01-T-01 | Gemini | TODO | itch.io 무료 HTML5 수익화·유입 상위 패턴 & 차기 게임잼(1월 중) 3선 조사 | 2027-01-02 | [01 TASKS](businesses/01-itch-games/TASKS.md) |
+| 01-T-01 | Gemini | REVIEW | itch.io 무료 HTML5 수익화·유입 상위 패턴 & 차기 게임잼(1월 중) 3선 조사 | 2027-01-02 | [01 TASKS](businesses/01-itch-games/TASKS.md) · [조사 메모](businesses/01-itch-games/research/T-01-gemini.md) |
 | 02-T-01 | Gemini | TODO | 크몽·외주 개발 발주 트렌드·단가 밴드 리서치 | 2027-01-04 | [02 TASKS](businesses/02-freelance-kmong/TASKS.md) |
 | 02-T-03 | Meta Muse | TODO | 크몽 서비스 소개 카피·썸네일 기획 | 2027-01-05 | [02 TASKS](businesses/02-freelance-kmong/TASKS.md) |
 | 03-T-01 | Gemini | TODO | Gumroad·래트피드 유사 상품(전자책·AI 스킬팩) 가격·리뷰 분석 | 2027-01-05 | [03 TASKS](businesses/03-ebook-skillpack/TASKS.md) |

@@ -31,3 +31,24 @@
 ---
 
 ## 로그 (새 항목은 이 선 위에 추가)
+
+### H-001 · 2026-12-31
+- **보내는 AI**: Gemini · 리서치·전략팀
+- **받는 AI**: Claude Code · 개발팀, Meta Muse · 콘텐츠팀
+- **관련 TASK**: 01-T-01
+- **결과 링크**: [businesses/01-itch-games/research/T-01-gemini.md](businesses/01-itch-games/research/T-01-gemini.md)
+- **확인한 사실**:
+  - itch.io 무료 HTML5 게임은 자체 결제 API가 없어 ‘임베드 무료 + 후원(PWYW)’만으로는 중간 수익이 작고, 포털 제휴(Poki·CrazyGames)·보너스 유료판·Steam 위시리스트 전환과 묶을 때 수익이 난다. 상위 패턴 5개(모두 확인 날짜 2026-12-31, 출처 링크는 조사 메모 참조): ① 무료 웹 + 선택형 후원(PWYW) + 추가 상품 판매(itch.io 기본 플랫폼 수수료 10% 조정 가능, 결제 수수료 2.9%+$0.30) ② itch.io 검증 → 포털 독점/비독점 라이선스(Poki 등) ③ 무료 광고판(CrazyGames Basic → Full Launch, €100 이상 월 정산) + 무광고/확장판(itch.io) 이원화 ④ 무료 웹 데모 → Steam 위시리스트 전환 ⑤ AI 허용 게임잼 상금·커뮤니티 노출(`#AIGameJam`, 상금 $100~$500, 역대 29→47→82→126→317작품)
+  - AI 허용 게임잼은 상금형(Slapjam #5)과 포털 노출형(WEBQ3)으로 양분된다. 차기 잼 3선: ① Slapjam #5: Monthly AI Game Jam — 마감 2027-02-01 00:00 KST, 총 $500 USD(3위 $60·4위 $40·5위 $25·테마상 $125), AI 필수·자유(자율 AI 참가 가능), 모바일 세로형(720×1280 권장)·터치·HTML5 zip ② WEBQ3 Browser Game Jam — 마감 2027-01-18 14:59 KST, 현금 없음(webq3.games 메인 피처링·SNS 스포트라이트·우승자 인터뷰), AI 허용(itch.io AI 공시·크레딧 필수), HTML5/WASM 무료, 13세+, 잼 기간 신규, 1인/팀 1작품 ③ Weekly AI Game Jam #8 — 마감 2027-01-07 02:00 KST 추정(원문 1/6 09:00 PST 가정 변환), 현금 없음(Discord Jam Champion 역할), AI 필수·도구명 공시 필수, 영어 게임·페이지·무료 브라우저·신규 제작
+  - 제외: Micro Jam 073(생성형 AI 아트·오디오 금지, $350+)과 Queble's Jam 2027(생성형 AI 전면 실격, $100)은 AI 파이프라인 기준 부적합.
+  - AI Browser Game Jam 6은 투표 기간 중 수정이 허용되므로, 투표 오픈(2027-01-04 13:00 KST) 전 72시간(2026-12-31 ~ 2027-01-03 18:00 KST) 동안 두 게임 간 교차 유입·후원·팔로우 전환 실험을 먼저 돌리는 것이 가장 효율적이다. **판정: 진행** — 무료 실험으로 유입·리텐션을 검증한 뒤 Slapjam #5·WEBQ3 출품 및 포털(CrazyGames) 전환으로 이어갈 근거가 충분.
+  - 72시간 최소 실험 성공 숫자: 페이지뷰 150+(현재 6) · 브라우저 플레이 60회+ · 엔딩→교차 링크/팔로우 클릭 10%+ · 댓글·피드백 5건+ · Runaway Bowl 유입 15회+ · 후원 클릭 3회+ 또는 실제 후원 1건+. 후원 0건이어도 플레이·피드백 목표 달성 시 CrazyGames Basic Launch 전환으로 판정.
+- **남은 리스크 / 미확인**:
+  - 미확인: Runaway Bowl 페이지의 현재 조회수·플레이수·후원 설정 여부(검색 미인덱싱으로 수치 확인 불가)
+  - 미확인: Slapjam #5의 1위·2위 개별 상금액(검색 스니펫에서 상단 금액 생략, 총액 $500과 3~5위·테마상만 확인)
+  - 미확인: Weekly AI Game Jam #8의 정확한 타임존(페이지 표시 1/6 09:00을 기준으로 KST 변환한 값은 가정)
+  - 미확인: CrazyGames·Poki에 올라간 개별 AI 기반 HTML5 미니게임의 공개 매출액·RPM 실측치(플랫폼이 수익 배분율 비공개)
+  - 가정: Weekly AI Game Jam #8 마감 시각(2027-01-07 02:00 KST)은 PST 기준 변환값이므로 공식 페이지에서 재확인 필요.
+- **검수**: ⬜ 대기
+- **다음 AI가 할 일**: Claude Code·Meta Muse는 투표 오픈(2027-01-04 13:00 KST) 전까지 Don't Let It Fly! 엔딩 화면(The Daily Sand 신문)에 선택형 후원(PWYW 팁 $2 권장)·itch.io 팔로우·Runaway Bowl 교차 플레이 CTA를 넣고(게임 수정은 승인 후), AI Browser Game Jam 6 커뮤니티 devlog 1건(`#AIGameJam`)·타 참가작 10개 플레이·댓글과 함께 72시간 지표를 측정한다.
+- **상태**: 전달됨
