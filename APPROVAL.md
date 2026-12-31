@@ -15,19 +15,19 @@
 - `WAIT` — 사람 승인 요청 중 (실행 전)
 - `HOLD` — 보류 메모 (아직 요청 아님 · 검토 후 `WAIT`로 올림)
 - `승인` / `반려` — 사람이 결정
-- `완료` — 실행 끝 (실행 결과에 링크·영수증·스크린샷)
+- `DONE`(완료) — 실행 끝 (실행 결과에 링크·영수증·스크린샷)
 
 ## 승인 큐
 
 | ID | 트랙 · TASK | 요청 AI | 요청일 | 구분 | 내용 | 금액·대상 | 상태 | 승인일 | 실행 결과 |
 |---|---|---|---|---|---|---|---|---|---|
-| A-001 | 01-T-02 | Claude Code | 2026-12-31 | 코드 수정 | `Runaway Bowl` PC 임베드 높이 `800→860` 조정 — itch.io 임베드 설정 (Height 800 → 860, 코드·ZIP 변경 없음) | `Runaway Bowl` itch.io 임베드 설정 | **WAIT** | | |
+| A-001 | 01-T-02 | Claude Code | 2026-12-31 | 코드 수정 | `Runaway Bowl` PC 임베드 높이 `800→860` 조정 — itch.io 임베드 설정 (Height 800 → 860, 코드·ZIP 변경 없음) | `Runaway Bowl` itch.io 임베드 설정 | **DONE** | 2026-12-31 | Height 800 → 860 반영 및 P / R 줄 무잘림 확인 (downloads/itch-runaway-bowl-h860.png) |
 | A-002 | 01 | Gemini | 2026-12-31 | 검토 메모 | `playzygo.io` / `PIKWARP` 등록 검토 — 계약·게시 전 조사 및 사용자 승인 필수 | 외부 웹 게임 포털 2곳(미계약) | **HOLD** | | |
 | A-003 | 01 | 운영·실행팀 | 2026-12-31 | 검토 메모 | 유료 결제/광고 연동 전 승인 — itch.io 유료 결제·광고 연동은 사전 승인 없이 진행 금지 | 유료 결제·광고 | **HOLD** | | |
 | A-004 | 02-T-04 | Pickle | 2026-12-31 | 검토 메모 | 크몽 제안·외주 지원서·메시지 최종 제출 — 건별로 승인 후 실행 | 외주 플랫폼 계정 · 건별 제출 | **HOLD** | | |
 | A-005 | 03-T-04 | Pickle | 2026-12-31 | 검토 메모 | Gumroad/래트피드 상품 공개·가격 확정 — 가격 확정 후 등록 | 스토어 상품 · 가격 미정 | **HOLD** | | |
-| A-006 | 01-T-02 | Claude Code | 2026-12-31 | 코드 수정 | `Don't Let It Fly!` 엔딩 화면에 교차 플레이·팔로우 링크와 재플레이 CTA 추가 (후원 링크는 숨김) | `Don't Let It Fly!` 소스 · itch.io 재업로드 | **WAIT** | | |
-| A-007 | 01-T-02 | Claude Code | 2026-12-31 | 코드 수정 | `Runaway Bowl` 재시작·모바일 수정 4건 반영 | `Runaway Bowl` 소스 · itch.io 재업로드 | **WAIT** | | |
+| A-006 | 01-T-02 | Claude Code | 2026-12-31 | 코드 수정 | `Don't Let It Fly!` 엔딩 화면에 교차 플레이·팔로우 링크와 재플레이 CTA 추가 (후원 링크는 숨김) | `Don't Let It Fly!` 소스 · itch.io 재업로드 | **WAIT** | | PR: https://github.com/Han-Jae-Won/dont-let-it-fly/pull/1 (`0faec7e`) — 머지·재업로드 승인 대기 |
+| A-007 | 01-T-02 | Claude Code | 2026-12-31 | 코드 수정 | `Runaway Bowl` 재시작·모바일 수정 4건 반영 | `Runaway Bowl` 소스 · itch.io 재업로드 | **WAIT** | | PR: https://github.com/Han-Jae-Won/runaway-bowl/pull/2 (`4294ae5`, `npm run verify` 23/23 통과) — 머지·재업로드 승인 대기 |
 
 > `HOLD` 항목은 아직 실행 요청이 아닙니다. 검토가 끝나 구체적 조건(금액·대상·일정)이 갖춰지면 새 `WAIT` 행으로 올립니다.
 > 01 트랙의 외부 게시(SNS·Reddit·메일 발송)는 T-03 카피가 준비되면 01-T-04에서 TASK ID를 적어 `WAIT`로 올립니다.
