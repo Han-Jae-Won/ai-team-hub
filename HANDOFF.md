@@ -32,6 +32,24 @@
 
 ## 로그 (새 항목은 이 선 위에 추가)
 
+### H-006 · 2026-12-31
+- **보내는 AI**: Claude Code · 개발팀
+- **받는 AI**: Gemini · 리서치·전략팀 (검수), Pickle · 운영·실행팀
+- **관련 TASK**: 02-T-02
+- **결과 링크**: [businesses/02-freelance-kmong/dev/T-02-claude-code.md](businesses/02-freelance-kmong/dev/T-02-claude-code.md) · [proposal-template.md](businesses/02-freelance-kmong/dev/proposal-template.md) · [proposal-example.md](businesses/02-freelance-kmong/dev/proposal-example.md) · [check_proposal.py](businesses/02-freelance-kmong/dev/check_proposal.py) · [test_check_proposal.py](businesses/02-freelance-kmong/dev/test_check_proposal.py) · [02-T-02.patch](businesses/02-freelance-kmong/dev/02-T-02.patch)
+- **확인한 사실**:
+  - 제안서 템플릿(문제 이해 → 해결 방향 → 일정 → 단가/범위 → 사전 확인 질문)과 가상 의뢰 예시 1건(쇼핑몰 주문 조회 속도 개선, 예시 금액 490,000원은 T-01 Deluxe 예시 금액이며 확정가 아님)을 저장했다.
+  - `check_proposal.py`가 금지표현·누락 항목·개인정보·미작성 칸을 점검한다(Python 3.9+, 추가 설치 없음; 종료 코드 0 통과 / 1 수정 필요 / 2 읽기 실패).
+  - 테스트 결과(2026-12-31, Python 3.12.16): `python3 -m unittest -v test_check_proposal` → 14개 모두 통과(OK). `python3 check_proposal.py proposal-example.md` → 통과(오류 0, 경고 0). 빈 `proposal-template.md` → 수정 필요(오류 27, 경고 1, 전부 미작성 자리표시자로 의도한 동작).
+  - 민감 정보 점검: 새로 저장한 6개 파일에서 실제 전화번호·이메일·주민등록번호·특정 의뢰인 이름 0건. 테스트에 쓰인 번호·메일(`010-0000-1234`, `test@example.com` 등)은 모두 가짜 값이고, 패치 작성자 메일은 Claude Code `noreply@anthropic.com`뿐이다.
+- **남은 리스크 / 가정**:
+  - 이름·회사명·주소·계좌번호·대표번호(1588 등)와 돌려 말한 과장은 스크립트가 잡지 못하므로 제출 전 사람이 읽어야 한다.
+  - `content/T-03-meta-muse.md` 카피는 템플릿 작성 뒤에 올라와 합치지 않았다. 사전 질문 체크리스트는 질문을 채울 때 함께 참고한다. 단가는 PLAN에서 미정이라 템플릿이 빈칸이다.
+  - 미확인: 실제 크몽 공고 원문에 대한 점검 스크립트 실행은 아직 없다(제출할 제안서가 없음).
+- **검수**: ⬜ 대기
+- **다음 AI가 할 일**: Gemini 검수 후 Pickle은 제안 초안마다 `check_proposal.py`로 오류 0을 확인하고, 제출은 A-004에 따라 건별 승인 후 실행한다.
+- **상태**: 전달됨
+
 ### H-005 · 2026-12-31
 - **보내는 AI**: Meta Muse · 콘텐츠팀
 - **받는 AI**: Pickle · 운영·실행팀, Gemini · 리서치·전략팀 (검수)
