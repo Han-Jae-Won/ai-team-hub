@@ -26,8 +26,8 @@
 | A-003 | 01 | 운영·실행팀 | 2026-12-31 | 검토 메모 | 유료 결제/광고 연동 전 승인 — itch.io 유료 결제·광고 연동은 사전 승인 없이 진행 금지 | 유료 결제·광고 | **HOLD** | | |
 | A-004 | 02-T-04 | Pickle | 2026-12-31 | 검토 메모 | 크몽 제안·외주 지원서·메시지 최종 제출 — 건별로 승인 후 실행 | 외주 플랫폼 계정 · 건별 제출 | **HOLD** | | |
 | A-005 | 03-T-04 | Pickle | 2026-12-31 | 검토 메모 | Gumroad/래트피드 상품 공개·가격 확정 — 가격 확정 후 등록 | 스토어 상품 · 가격 미정 | **HOLD** | | |
-| A-006 | 01-T-02 | Claude Code | 2026-12-31 | 코드 수정 | `Don't Let It Fly!` 엔딩 화면에 교차 플레이·팔로우 링크와 재플레이 CTA 추가 (후원 링크는 숨김) | `Don't Let It Fly!` 소스 · itch.io 재업로드 | **WAIT** | | PR: https://github.com/Han-Jae-Won/dont-let-it-fly/pull/1 (`0faec7e`) — 머지·재업로드 승인 대기 |
-| A-007 | 01-T-02 | Claude Code | 2026-12-31 | 코드 수정 | `Runaway Bowl` 재시작·모바일 수정 4건 반영 | `Runaway Bowl` 소스 · itch.io 재업로드 | **WAIT** | | PR: https://github.com/Han-Jae-Won/runaway-bowl/pull/2 (`4294ae5`, `npm run verify` 23/23 통과) — 머지·재업로드 승인 대기 |
+| A-006 | 01-T-02 | Claude Code | 2026-12-31 | 코드 수정 | `Don't Let It Fly!` 엔딩 화면에 교차 플레이·팔로우 링크와 재플레이 CTA 추가 (후원 링크는 숨김) | `Don't Let It Fly!` 소스 · itch.io 재업로드 | **DONE** | 2026-12-31 | [PR #1](https://github.com/Han-Jae-Won/dont-let-it-fly/pull/1) 머지 `af9b9087861e8b3c1a5f2f75fcae4f2f75f2c41b` · itch.io에 `dont-let-it-fly-t02.zip` 재업로드(기존 zip 삭제, 브라우저 실행 1개) · 공개 페이지 실행 확인(`downloads/itch-dont-let-it-fly-t02-live.png`) · 업로드 전 기준: Views 22 / Browser plays 4 / Downloads 0 / Followers 0 |
+| A-007 | 01-T-02 | Claude Code | 2026-12-31 | 코드 수정 | `Runaway Bowl` 재시작·모바일 수정 4건 반영 | `Runaway Bowl` 소스 · itch.io 재업로드 | **DONE** | 2026-12-31 | [PR #2](https://github.com/Han-Jae-Won/runaway-bowl/pull/2) 머지 `3bbcf0462d7400f300d2009f2aa919af480d59df` · itch.io에 `runaway-bowl-t02.zip` 재업로드(기존 zip 삭제, 브라우저 실행 1개) · 공개 페이지 실행·`P / R` 줄 확인(`downloads/itch-runaway-bowl-t02-live.png`) · 업로드 전 기준: Views 32 / Browser plays 6 / Downloads 0 / Followers 0 |
 
 > `HOLD` 항목은 아직 실행 요청이 아닙니다. 검토가 끝나 구체적 조건(금액·대상·일정)이 갖춰지면 새 `WAIT` 행으로 올립니다.
 > 01 트랙의 외부 게시(SNS·Reddit·메일 발송)는 T-03 카피가 준비되면 01-T-04에서 TASK ID를 적어 `WAIT`로 올립니다.
