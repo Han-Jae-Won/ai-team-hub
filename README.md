@@ -83,6 +83,6 @@ ai-team-hub/
 ## 연결 채널
 
 - 작업 알림·기록: **Slack `#비서-피클`**
-- 이 저장소: **GitHub `@Han-Jae-Won` / `ai-team-hub`** (비공개)
+- 이 저장소: **GitHub `@Han-Jae-Won` / `ai-team-hub`** (공개)
 - 홍보 채널(01 트랙): Instagram `@supermanderam`, Threads `@hangdudjd`, X `@hanjaewon42`, Reddit `r/itchio` — Facebook은 보안 확인으로 수동 게시 대기
 - AI끼리 직접 호출하지 않고 위 채널과 이 저장소의 파일로만 넘깁니다.
